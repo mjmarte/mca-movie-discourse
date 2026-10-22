@@ -5,7 +5,9 @@ HERE <- local({
   normalizePath(".")
 })
 
-for (fig in c("figure01.R", "figure02.R", "figure03.R")) {
+# JMIR figure set (Oct 2026): figure01-03 are the three panels of the former Figure 1,
+# figure04 the former Figure 2, figure05 the former Figure 3; figureS1 is the pipeline.
+for (fig in c("figure01.R", "figure02.R", "figure03.R", "figure04.R", "figure05.R", "figureS1.R")) {
   cat("\n==", fig, "==\n")
 
   ok <- tryCatch({ sys.source(file.path(HERE, fig), envir = new.env(parent = globalenv())); TRUE },

@@ -27,6 +27,19 @@ CLIP_SHORT <- c(AKB = "Akeelah", CMIYC = "Catch Me", GWH = "Good Will", MIR = "M
                 MOON = "Moonlight", NCOM = "No Country", PT = "Parent Trap",
                 PC = "Partly Cloudy")
 
+# Full clip titles, used on figure axes and strips (JMIR round, Oct 2026); the short forms
+# remain the keys of results/tables/projection_coords.csv.
+CLIP_FULL <- c(AKB = "Akeelah and the Bee", CMIYC = "Catch Me If You Can",
+               GWH = "Good Will Hunting", MIR = "Miracle", MOON = "Moonlight",
+               NCOM = "No Country for Old Men", PT = "The Parent Trap",
+               PC = "Partly Cloudy")
+
+# Group wording for figures. JMIR does not allow person-centred abbreviations (HC, PWA)
+# anywhere in an image; the data keep "HC"/"PWA" as internal codes only.
+GROUP_LABELS       <- c(HC = "Control group",       PWA = "Aphasia group")
+PARTICIPANT_LABELS <- c(HC = "Control participant", PWA = "Participant with aphasia")
+CLASS_LABELS       <- c(HC = "Control",             PWA = "Aphasia")
+
 FEATURE_LABELS <- c(
   mc_coverage_percentage       = "MC completeness",
   mc_avg_distance_to_centroid  = "MC distance to centroid",
@@ -36,7 +49,7 @@ FEATURE_LABELS <- c(
   total_filled_pauses          = "Nonverbal utterances count",
   word_count                   = "Word count",
   mlu_morphemes                = "MLU morphemes",
-  honore_statistic             = "Honore's statistic",
+  honore_statistic             = "Honoré statistic",   # non-possessive eponym (JMIR)
   frequency_range              = "Frequency range",
   high_freq_word_ratio         = "High-frequency word ratio",
   mean_log_frequency           = "Mean log frequency",
